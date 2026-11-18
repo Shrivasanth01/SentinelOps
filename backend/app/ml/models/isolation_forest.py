@@ -113,3 +113,4 @@ class IsolationForestModel:
         is_anomaly = (preds == -1) | (normalized >= MLConfig.ANOMALY_SCORE_THRESHOLD)
 
         return raw, normalized, is_anomaly
+

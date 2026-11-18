@@ -66,3 +66,4 @@ class ModelEvaluator:
                 "Evaluation reflects decision score separation and statistical normality."
             ),
         }
+

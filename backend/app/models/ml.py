@@ -93,3 +93,4 @@ class MLModelRecord(Base):
 
     def __repr__(self) -> str:
         return f"<MLModelRecord version={self.version} active={self.is_active} status={self.status}>"
+

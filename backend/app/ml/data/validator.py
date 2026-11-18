@@ -82,3 +82,4 @@ class DatasetValidator:
             if np.issubdtype(df[col].dtype, np.number):
                 variances[col] = float(df[col].var())
         return variances
+

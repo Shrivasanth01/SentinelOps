@@ -252,3 +252,4 @@ async def acknowledge_anomaly(
             detail=f"Anomaly event '{anomaly_id}' not found for acknowledgment",
         )
     return event
+

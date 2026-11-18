@@ -83,3 +83,4 @@ class AnomalyPredictor:
 
 
 predictor = AnomalyPredictor()
+

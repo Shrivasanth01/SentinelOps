@@ -76,3 +76,4 @@ class FeatureEngineer:
                 values.append(0.0)
 
         return np.array(values, dtype=np.float64)
+

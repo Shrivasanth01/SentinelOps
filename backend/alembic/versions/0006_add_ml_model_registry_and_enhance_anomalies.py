@@ -72,3 +72,4 @@ def downgrade() -> None:
     op.drop_index(op.f("ix_ml_model_records_is_active"), table_name="ml_model_records")
     op.drop_index(op.f("ix_ml_model_records_version"), table_name="ml_model_records")
     op.drop_table("ml_model_records")
+

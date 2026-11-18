@@ -6,3 +6,4 @@ __all__ = [
     "ModelRegistry",
     "model_registry",
 ]
+

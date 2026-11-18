@@ -94,3 +94,4 @@ class FeatureSchemaResponse(BaseModel):
     base_features: List[FeatureItem]
     derived_features: List[FeatureItem]
     total_features: int
+

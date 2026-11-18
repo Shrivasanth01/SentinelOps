@@ -41,3 +41,4 @@ class FeatureScaler:
 
     def get_scales(self) -> Optional[np.ndarray]:
         return self.scaler.scale_ if self.is_fitted else None
+

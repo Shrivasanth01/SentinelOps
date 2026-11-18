@@ -100,3 +100,4 @@ class AnomalyTimelineResponse(BaseModel):
 class AnomalyAcknowledgeRequest(BaseModel):
     acknowledged_by: str = Field(..., min_length=2, max_length=64, description="Operator identifier")
     notes: Optional[str] = Field(None, max_length=2000, description="Investigation findings or remediation notes")
+
