@@ -82,7 +82,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               Observatory Rail
             </span>
           ) : (
-            <span className="w-2 h-2 rounded-full bg-obs-accent mx-auto" />
+            <span className="w-2 h-2 rounded-full bg-obs-healthy mx-auto" />
           )}
           <button
             onClick={() => setIsExpanded(!isExpanded)}

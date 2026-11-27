@@ -69,15 +69,15 @@ export const Topbar: React.FC<TopbarProps> = ({
       <div className="flex items-center gap-4">
         {/* Brand Aperture & Name */}
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded border border-obs-accent/40 bg-obs-accent/10 flex items-center justify-center text-obs-accent shadow-sm shadow-obs-accent/20">
+          <div className="w-8 h-8 rounded border border-obs-healthy/40 bg-obs-healthy/10 flex items-center justify-center text-obs-healthy shadow-sm shadow-obs-healthy/20">
             <Radio className="w-4 h-4 animate-pulse" />
           </div>
           <div className="hidden sm:block">
             <div className="flex items-center gap-2">
               <span className="font-bold tracking-wider text-obs-text-primary text-sm font-sans">
-                SENTINEL<span className="text-obs-accent">OPS</span>
+                SENTINEL<span className="text-obs-healthy">OPS</span>
               </span>
-              <span className="text-[9px] font-mono px-1 py-0.5 rounded bg-obs-surface border border-obs-border text-obs-accent">
+              <span className="text-[9px] font-mono px-1 py-0.5 rounded bg-obs-surface border border-obs-healthy/30 text-obs-healthy">
                 OBSERVATORY v1.5
               </span>
             </div>

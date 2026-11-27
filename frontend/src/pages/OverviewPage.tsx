@@ -100,7 +100,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({
       {/* Top Observatory Scope Bar */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 p-3.5 rounded-lg border border-obs-border bg-obs-panel/70 backdrop-blur-sm font-mono">
         <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded border border-obs-accent/30 bg-obs-accent/10 flex items-center justify-center text-obs-accent shrink-0">
+          <div className="w-8 h-8 rounded border border-obs-healthy/30 bg-obs-healthy/10 flex items-center justify-center text-obs-healthy shrink-0">
             <Radio className="w-4 h-4 animate-pulse" />
           </div>
           <div>
