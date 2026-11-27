@@ -162,3 +162,4 @@ export interface AnomalyAcknowledgeRequest {
   acknowledged_by: string;
   notes?: string;
 }
+

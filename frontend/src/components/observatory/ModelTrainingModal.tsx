@@ -220,3 +220,4 @@ export const ModelTrainingModal: React.FC<ModelTrainingModalProps> = ({
     </div>
   );
 };
+
